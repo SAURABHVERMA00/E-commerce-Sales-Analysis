@@ -1,0 +1,16 @@
+# Used by backend/Dockerfile, whose build context is the project root.
+.venv
+.tools
+.git
+**/__pycache__
+**/.pytest_cache
+**/.env
+frontend
+reports
+docs
+analysis/notebooks
+analysis/visualizations
+analysis/dataset
+# The image ships the sample dataset only; the active one lives in a volume.
+backend/app/data/uploads
+backend/app/data/processed

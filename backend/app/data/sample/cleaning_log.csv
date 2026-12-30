@@ -1,0 +1,6 @@
+RecordType,rows,value,pct_of_raw_rows
+sale,106011,70283067.0,82.19
+cancelled,18329,6919284.3,14.21
+no_value,2572,0.0,1.99
+returned,2057,1387692.0,1.59
+exact_duplicate (removed),6,,0.0

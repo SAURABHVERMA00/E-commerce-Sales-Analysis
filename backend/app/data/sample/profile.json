@@ -1,0 +1,70 @@
+{
+  "name": "Amazon India sale report",
+  "source_file": "Amazon Sale Report.csv",
+  "columns": {
+    "order_id": "Order ID",
+    "order_date": "Date",
+    "status": "Status",
+    "channel": "Fulfilment",
+    "product": "Style",
+    "sku": "SKU",
+    "category": "Category",
+    "variant": "Size",
+    "quantity": "Qty",
+    "amount": "Amount",
+    "city": "ship-city",
+    "region": "ship-state",
+    "customer_type": "B2B"
+  },
+  "date_format": "%m-%d-%y",
+  "currency": "INR",
+  "labels": {
+    "region": "State",
+    "channel": "Fulfilment channel",
+    "variant": "Size",
+    "product": "Style",
+    "city": "City"
+  },
+  "status_groups": {
+    "Shipped": "Shipped",
+    "Shipped - Delivered to Buyer": "Delivered",
+    "Shipped - Picked Up": "In transit",
+    "Shipped - Out for Delivery": "In transit",
+    "Pending": "Pending",
+    "Pending - Waiting for Pick Up": "Pending",
+    "Shipping": "Pending",
+    "Shipped - Returned to Seller": "Returned",
+    "Shipped - Returning to Seller": "Returned",
+    "Shipped - Rejected by Buyer": "Returned",
+    "Shipped - Lost in Transit": "Lost or damaged",
+    "Shipped - Damaged": "Lost or damaged",
+    "Cancelled": "Cancelled"
+  },
+  "remove_duplicates": true,
+  "ignore_columns": [
+    "index"
+  ],
+  "title_case_places": true,
+  "region_aliases": {
+    "New Delhi": "Delhi",
+    "Rajshthan": "Rajasthan",
+    "Rajsthan": "Rajasthan",
+    "Rj": "Rajasthan",
+    "Orissa": "Odisha",
+    "Pondicherry": "Puducherry",
+    "Punjab/Mohali/Zirakpur": "Punjab",
+    "Pb": "Punjab",
+    "Nl": "Nagaland",
+    "Ar": "Arunachal Pradesh",
+    "Dadra And Nagar": "Dadra and Nagar Haveli",
+    "Apo": "Unknown"
+  },
+  "city_aliases": {
+    "Bangalore": "Bengaluru",
+    "Gurgaon": "Gurugram",
+    "Bombay": "Mumbai",
+    "Calcutta": "Kolkata"
+  },
+  "raw_rows": 128975,
+  "created_at": "2026-12-24T11:57:43.286210+00:00"
+}

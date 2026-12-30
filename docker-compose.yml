@@ -1,0 +1,35 @@
+# Start both services:  docker compose up --build
+#   Dashboard  http://localhost:5173
+#   API        http://localhost:8000   (Swagger UI at /docs)
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      CORS_ORIGINS: http://localhost:5173,http://127.0.0.1:5173
+      # Set to "true" only to connect to a shop on your own machine or network.
+      CONNECTOR_ALLOW_PRIVATE_HOSTS: "false"
+    volumes:
+      # Keeps an uploaded dataset, and a connected store's saved key, across restarts.
+      # Empty on first start, so the bundled sample is copied in.
+      - dataset:/app/backend/app/data/processed
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        # Address the browser uses to reach the API.
+        VITE_API_BASE_URL: http://localhost:8000
+    ports:
+      - "5173:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  dataset:

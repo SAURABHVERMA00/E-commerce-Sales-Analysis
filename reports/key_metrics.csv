@@ -1,0 +1,22 @@
+metric,value
+Gross revenue,71670759.0
+Returns value,-1387692.0
+Net revenue,70283067.0
+Return rate (% of gross revenue),1.9362038568616247
+Return rate where returns are recorded (%),6.582868267635911
+Total orders,100727.0
+Order lines billed,108068.0
+Units sold,108480.0
+Net units after returns,106398.0
+Products sold,1369.0
+SKUs sold,7093.0
+Categories,9.0
+Regions,36.0
+Average order value (mean),711.534732494763
+Median order value,641.0
+Average units per order,1.076970425010176
+Average selling price per unit,660.6817754424778
+Cancelled order lines,18329.0
+Cancellation rate (% of order lines),14.501135311755817
+Share of gross revenue from business buyers (%),0.7805135703948664
+Share of gross revenue without return data (%),70.58723070031951

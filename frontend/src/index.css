@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/* Design tokens. Tailwind turns each --color-* into utilities such as
+   bg-brand-600 or text-ink-soft, so components never hardcode hex values. */
+@theme {
+  /* Inter has no Hindi letters; the Devanagari fonts are used for them when the device has one. */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", sans-serif;
+
+  --color-canvas: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-line: #e6e8ec;
+  --color-line-strong: #d3d7de;
+
+  --color-ink: #111827;
+  --color-ink-soft: #5b6472;
+  --color-ink-faint: #8a93a2;
+
+  --color-navy-950: #0b1324;
+  --color-navy-900: #0f1a30;
+  --color-navy-800: #17243f;
+  --color-navy-700: #22304f;
+  --color-navy-300: #9aa7c0;
+
+  --color-brand-50: #eef5fe;
+  --color-brand-100: #cce3fd;
+  --color-brand-500: #338ced;
+  --color-brand-600: #257de0;
+  --color-brand-700: #1b64be;
+
+  --color-positive: #006c10;
+  --color-negative: #c5303a;
+
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.04), 0 1px 3px rgb(16 24 40 / 0.04);
+}
+
+html {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+}
+
+/* Numbers in tables and KPI rows line up vertically. */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-600);
+  outline-offset: 2px;
+}
+
+.recharts-wrapper:focus,
+.recharts-surface:focus,
+.recharts-wrapper *:focus {
+  outline: none;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(2px); }
+  to { opacity: 1; transform: none; }
+}
+
+.animate-fade-in {
+  animation: fade-in 180ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in, .animate-pulse { animation: none; }
+}

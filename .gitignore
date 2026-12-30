@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# The dataset (23 MB) is small enough to commit. To keep it out of the
+# repository instead, uncomment the next line and follow the download
+# instructions in analysis/README.md.
+# analysis/dataset/*.csv
+
+# Environment files (copy the .env.example files instead)
+.env
+.env.local
+
+# Backend
+.pytest_cache/
+# Files uploaded through the dashboard, and the dataset currently in use.
+# The bundled sample (backend/app/data/sample/) is committed and is copied
+# into processed/ when that folder is empty.
+backend/app/data/uploads/
+backend/app/data/processed/
+
+# Frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Project-local Node.js used during development (install Node 20+ yourself)
+.tools/
